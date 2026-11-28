@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080d18">
+    <title>SanchitBuilds | Portfolio Manager</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="/socket.io/socket.io.js"></script>
+</head>
+
+<body>
+    <main class="shell">
+        <header class="header">
+            <a class="brand" href="/">
+                <span class="brand-icon">S</span>
+                <span>SanchitBuilds<small>PORTFOLIO MANAGER</small></span>
+            </a>
+            <a class="portfolio-link" href="/portfolio" target="_blank">
+                View Live Portfolio ↗
+            </a>
+        </header>
+
+        <section class="intro">
+            <span class="eyebrow">PERSONAL PORTFOLIO CONTROL CENTER</span>
+            <h1>Manage your portfolio<span>.</span></h1>
+            <p>Use your C++ terminal to create and update your professional website from any device on your local
+                network.</p>
+        </section>
+
+        <section class="connection card">
+            <div class="section-title">
+                <div>
+                    <span class="eyebrow">01 / CONNECTION</span>
+                    <h2>Connect to your computer</h2>
+                </div>
+                <span id="status" class="status">Connecting...</span>
+            </div>
+
+            <label for="pin">Server access PIN</label>
+            <div class="connect-row">
+                <input id="pin" type="password" placeholder="Enter your PIN">
+                <button id="connectBtn">Connect</button>
+            </div>
+        </section>
+
+        <section class="card terminal-card">
+            <div class="section-title">
+                <div>
+                    <span class="eyebrow">02 / C++ MANAGEMENT</span>
+                    <h2>Interactive terminal</h2>
+                </div>
+                <span class="live-dot">● LIVE</span>
+            </div>
+
+            <div class="terminal">
+                <div class="terminal-top">
+                    <div class="window-dots"><i></i><i></i><i></i></div>
+                    <span>main.cpp — Portfolio Manager</span>
+                    <button id="clearBtn">Clear</button>
+                </div>
+
+                <pre id="output">Connect using your PIN to start your C++ portfolio manager.</pre>
+
+                <form id="inputForm" class="input-row">
+                    <span>&gt;</span>
+                    <input id="userInput" type="text" placeholder="Enter your answer..." autocomplete="off" disabled>
+                    <button id="sendBtn" disabled>Send</button>
+                </form>
+            </div>
+
+            <div class="terminal-actions">
+                <button id="runBtn" disabled>▶ Run C++ Program</button>
+                <button id="stopBtn" class="stop" disabled>■ Stop</button>
+            </div>
+        </section>
+
+        <section class="quick-grid">
+            <a class="quick-card" href="/portfolio" target="_blank">
+                <span>↗</span>
+                <h3>Live portfolio</h3>
+                <p>See your latest website.</p>
+            </a>
+            <div class="quick-card">
+                <span>⌘</span>
+                <h3>C++ powered</h3>
+                <p>Manage content using your C++ program.</p>
+            </div>
+            <div class="quick-card">
+                <span>◉</span>
+                <h3>Live synchronization</h3>
+                <p>Connected browsers receive updates.</p>
+            </div>
+        </section>
+
+        <footer>Made with care by <strong>SanchitBuilds</strong></footer>
+    </main>
+    <script src="app.js"></script>
+</body>
+
+</html>

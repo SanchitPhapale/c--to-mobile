@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080d18">
+    <meta name="description" content="Professional developer portfolio">
+    <title>My Portfolio | SanchitBuilds</title>
+    <link rel="stylesheet" href="portfolio.css">
+    <script src="/socket.io/socket.io.js"></script>
+</head>
+
+<body>
+    <nav class="navbar">
+        <a href="#home" class="logo"><span>S</span> Portfolio.</a>
+
+        <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#education">Education</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <div class="nav-actions">
+            <button id="themeBtn" aria-label="Toggle theme">☼</button>
+            <a href="#contact" class="nav-contact">Let's Talk ↗</a>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero section" id="home">
+            <div class="hero-content">
+                <span class="availability"><i></i> OPEN TO OPPORTUNITIES</span>
+                <p class="hello">HELLO, I'M</p>
+                <h1 id="name">Your Name<span>.</span></h1>
+                <h2 id="role">Developer</h2>
+                <p class="hero-description" id="aboutPreview">
+                    Welcome to my professional portfolio.
+                </p>
+                <div class="hero-actions">
+                    <a href="#projects" class="primary-btn">Explore My Work ↗</a>
+                    <a href="#contact" class="secondary-btn">Contact Me</a>
+                </div>
+                <div class="location" id="location">⌖ India</div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="visual-card">
+                    <div class="visual-top">
+                        <span>MY PROFILE</span>
+                        <span class="visual-live">● LIVE</span>
+                    </div>
+                    <div class="avatar" id="avatar">Y</div>
+                    <h3 id="visualName">Your Name</h3>
+                    <p id="visualRole">Developer</p>
+                    <div class="visual-divider"></div>
+                    <div class="visual-stat">
+                        <span>Skills</span>
+                        <strong id="skillCount">0+</strong>
+                    </div>
+                    <div class="visual-stat">
+                        <span>Projects</span>
+                        <strong id="projectCount">0+</strong>
+                    </div>
+                </div>
+                <div class="floating-label">✦ Built with passion</div>
+            </div>
+        </section>
+
+        <section class="section about-section" id="about">
+            <div class="section-heading">
+                <span>01 / ABOUT</span>
+                <h2>About <em>Me</em></h2>
+            </div>
+            <div class="about-content">
+                <div class="about-mark">“</div>
+                <p id="aboutText">Welcome to my professional portfolio.</p>
+            </div>
+        </section>
+
+        <section class="section" id="skills">
+            <div class="section-heading">
+                <span>02 / EXPERTISE</span>
+                <h2>My <em>Skills</em></h2>
+                <p>Technologies and tools I work with.</p>
+            </div>
+            <div class="skills-grid" id="skillsGrid"></div>
+        </section>
+
+        <section class="section" id="education">
+            <div class="section-heading">
+                <span>03 / JOURNEY</span>
+                <h2>My <em>Education</em></h2>
+            </div>
+            <div class="education-card">
+                <div class="education-icon">✦</div>
+                <div>
+                    <span class="card-label">EDUCATION</span>
+                    <p id="educationText">Add your education details.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="projects">
+            <div class="section-heading">
+                <span>04 / SELECTED WORK</span>
+                <h2>Featured <em>Projects</em></h2>
+                <p>Some of the work I have created.</p>
+            </div>
+            <div class="projects-grid" id="projectsGrid"></div>
+        </section>
+
+        <section class="section contact-section" id="contact">
+            <div class="section-heading">
+                <span>05 / GET IN TOUCH</span>
+                <h2>Let's create something <em>great.</em></h2>
+                <p>Have an opportunity or a project in mind? Let's connect.</p>
+            </div>
+            <div class="contact-grid">
+                <a class="contact-card" id="emailLink" href="#">
+                    <span>✉</span>
+                    <small>EMAIL</small>
+                    <strong id="emailText">your@email.com</strong>
+                </a>
+                <a class="contact-card" id="phoneLink" href="#">
+                    <span>☎</span>
+                    <small>PHONE</small>
+                    <strong id="phoneText">Not provided</strong>
+                </a>
+                <a class="contact-card" id="githubLink" href="#" target="_blank" rel="noopener">
+                    <span>⌘</span>
+                    <small>GITHUB</small>
+                    <strong>Visit Profile ↗</strong>
+                </a>
+                <a class="contact-card" id="linkedinLink" href="#" target="_blank" rel="noopener">
+                    <span>in</span>
+                    <small>LINKEDIN</small>
+                    <strong>Connect ↗</strong>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <a href="#home" class="logo"><span>S</span> Portfolio.</a>
+        <p>Designed with care by <a href="https://sanchitbuilds.com" target="_blank"
+                rel="noopener">SanchitBuilds.com</a></p>
+        <span>© <span id="year"></span> All rights reserved.</span>
+    </footer>
+
+    <div id="liveNotice" class="live-notice">Portfolio updated ✓</div>
+
+    <script src="portfolio.js"></script>
+</body>
+
+</html>
